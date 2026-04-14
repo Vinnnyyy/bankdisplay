@@ -12,5 +12,4 @@ A clean landing page concept built with HTML and CSS.
 - `index.html`
 - `styles.css`
 
-## Run locally
-Open `index.html` in a browser.
+https://vinnnyyy.github.io/bankdisplay/
